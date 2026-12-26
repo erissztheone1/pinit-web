@@ -174274,35 +174274,36 @@ p=m.w
 o=r.d
 n=r.gBH()
 l.push(A.iL(new A.h(q*p,o*3250),Math.abs(r.gBH().b),Math.abs(n.a)))}return l},
-bbh(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=f.x,d=f.bvw(),c=f.gRz()
-if(d.length===0||J.fx(f.aB,new A.bk3(c))){s=A.eU(e.a/2,e.b/2,0)
-r=f.cy
+bbh(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=e.x,c=e.bvw(),b=e.gRz()
+if(c.length===0||J.fx(e.aB,new A.bk3(b))){s=A.eU(d.a/2,d.b/2,0)
+r=e.cy
 r=A.k_(r,r,1)
 q=s.f1(r)
-return q.af(0,A.eU(-f.w/2,-1625,0))}s=e.a
-r=e.b
-p=Math.max(200,r-f.gafi())
-if(c.gd8(c))o=B.e.f4(d,new A.bk4()).c5(40)
+return q.af(0,A.eU(-e.w/2,-1625,0))}s=d.a
+r=d.b
+p=Math.max(200,r-e.gafi())
+if(b.gd8(b))o=B.e.f4(c,new A.bk4()).c5(40)
 else{n=A.a([],t.e)
-for(m=J.ac(f.gc8());m.n();){l=m.gD()
+for(m=J.ac(e.gc8());m.n();){l=m.gD()
 if(!l.Z)k=!(l.W!=null&&l.P!=null&&l.aH!=null)
 else k=!1
-if(k){k=l.w*f.w-f.iu(l).b/2
+if(k){k=l.w*e.w-e.iu(l).b/2
 j=l.x*3250
-n.push(new A.A(k,j,k+f.iu(l).b,j+f.iu(l).a))}}o=A.crl(n,new A.a3(s,p))}if(o!=null){r=Math.min(s/(o.c-o.a),p/(o.d-o.b))
-n=f.cy
-i=B.j.M(r,n,Math.max(n,2))
+n.push(new A.A(k,j,k+e.iu(l).b,j+e.iu(l).a))}}o=A.crl(n,new A.a3(s,p))}if(o!=null){i=s>=900?1.2:2
+r=Math.min(s/(o.c-o.a),p/(o.d-o.b))
+n=e.cy
+h=B.j.M(r,n,Math.max(n,i))
 p=A.eU(s/2,p/2,0)
-s=A.k_(i,i,1)
+s=A.k_(h,h,1)
 q=p.f1(s)
-return q.af(0,A.eU(-o.gaW().a,-o.gaW().b,0))}if(d.length===0){h=A.iL(new A.h(f.w/2,1625),10,10)
-g=0.9*s/230}else{h=B.e.f4(d,new A.bk5())
-g=Math.min(s/(h.c-h.a+40),r/(h.d-h.b+200))}p=f.cy
-g=B.j.M(g,p,Math.max(p,1.5))
+return q.af(0,A.eU(-o.gaW().a,-o.gaW().b,0))}if(c.length===0){g=A.iL(new A.h(e.w/2,1625),10,10)
+f=0.9*s/230}else{g=B.e.f4(c,new A.bk5())
+f=Math.min(s/(g.c-g.a+40),r/(g.d-g.b+200))}p=e.cy
+f=B.j.M(f,p,Math.max(p,1.5))
 r=A.eU(s/2,r/2,0)
-s=A.k_(g,g,1)
+s=A.k_(f,f,1)
 q=r.f1(s)
-return q.af(0,A.eU(-h.gaW().a,-h.gaW().b,0))},
+return q.af(0,A.eU(-g.gaW().a,-g.gaW().b,0))},
 qE(a,b){var s,r,q,p,o,n,m=this,l=m.w
 if(l===0||m.x.ga7(0))return
 if(m.bn){s=m.x
