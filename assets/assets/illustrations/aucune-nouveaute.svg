@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480"><g><polygon points="96,210 240,104 384,210" fill="#D9C6A3"></polygon><rect x="96" y="210" width="288" height="170" rx="4" fill="#EBDDC2"></rect></g><polygon points="96,212 240,306 384,212 384,380 96,380" fill="#FDF6E8"></polygon><polygon points="96,380 210,292 240,312 270,292 384,380" fill="#F5EBD8"></polygon>
+<g><circle cx="240" cy="126" r="24" fill="#008392"></circle><circle cx="240" cy="126" r="15" fill="none" stroke="#5FB5BD" stroke-width="3"></circle></g>
+<path d="M300 72 q10 -8 20 0 M330 52 q8 -6 16 0 M352 34 q6 -5 12 0" stroke="#7A6A5A" stroke-width="4" stroke-linecap="round" fill="none"></path></svg>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/pinit-web/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Pin'it : un mur partagé pour votre groupe. Un mur. Votre groupe. Tout ce qui compte.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Pin'it">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Pin'it</title>
+  <meta name="theme-color" content="#3B2414">
+  <link rel="manifest" href="manifest.json">
+  <meta property="og:title" content="Pin'it">
+  <meta property="og:description" content="Un mur partagé pour votre groupe. Tout ce qui compte, au même endroit.">
+  <meta property="og:image" content="icons/Icon-512.png">
+  <style>
+    /* L'attente pendant que l'app se charge : le même bois sombre que l'accueil, jamais une page blanche. */
+    html, body { height: 100%; margin: 0; background: #2A180C; }
+    #attente { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 40%, #4A2E19, #2A180C 75%); transition: opacity .35s; }
+    #attente img { width: 96px; height: 96px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,.45); animation: souffle 1.8s ease-in-out infinite; }
+    @keyframes souffle { 50% { transform: translateY(-6px); } }
+    @media (prefers-reduced-motion: reduce) { #attente img { animation: none; } #attente { transition: none; } }
+  </style>
+</head>
+<body>
+  <div id="attente" role="status" aria-label="Pin'it"><img src="icons/Icon-192.png" alt=""></div>
+  <script>
+    addEventListener('flutter-first-frame', function () {
+      var a = document.getElementById('attente');
+      if (a) { a.style.opacity = 0; setTimeout(function () { a.remove(); }, 400); }
+    });
+  </script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
