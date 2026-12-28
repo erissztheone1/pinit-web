@@ -54806,7 +54806,7 @@ break A}if("Cr\xe9er mon premier mur"===a){s=$.a().gDN()
 break A}if("J'ai un code d'invitation"===a){s=$.a().gGj()
 break A}if("Vide, ou d\xe9j\xe0 compos\xe9"===a){s=$.a().gOL()
 break A}if("Rejoindre un mur"===a){s=$.a().gt7()
-break A}if("Quelqu'un t'a donn\xe9 un code ?"===a){s=$.a().gMz()
+break A}if("Quelqu'un t'a donn\xe9 un code\xa0?"===a){s=$.a().gMz()
 break A}if("Cr\xe9er un groupe de murs"===a){s=$.a().gXj()
 break A}if(u.E6===a){s=$.a().ga5h()
 break A}if("Inviter des membres"===a){s=$.a().ga0w()
@@ -159195,7 +159195,7 @@ gDN(){return"Cr\xe9er mon premier mur"},
 gGj(){return"J'ai un code d'invitation"},
 gOL(){return"Vide, ou d\xe9j\xe0 compos\xe9"},
 gt7(){return"Rejoindre un mur"},
-gMz(){return"Quelqu'un t'a donn\xe9 un code ?"},
+gMz(){return"Quelqu'un t'a donn\xe9 un code\xa0?"},
 gXj(){return"Cr\xe9er un groupe de murs"},
 ga5h(){return u.E6},
 a23(a){return"Mes murs, "+a},
